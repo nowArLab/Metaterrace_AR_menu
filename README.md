@@ -32,4 +32,4 @@ El acceso a la cámara requiere HTTPS (o `localhost`), y el tipo MIME `applicati
 ## Ramas
 
 - `main`: build publicada.
-- `fixes`: rama con cambios adicionales.
+- `fixes`: rama secundaria.
